@@ -1,0 +1,40 @@
+{
+  "solver": "@qurore",
+  "affiliation": "Exactory",
+  "primary_model": "gpt-6.3-astra",
+  "runs": [
+    {
+      "harness": "exactory",
+      "model": "gpt-6.3-astra",
+      "reasoning_effort": "max",
+      "run_parameters": {
+        "host": "codex",
+        "host_version": "0.180.0",
+        "exactory_version": "0.97.0",
+        "workflow": "exactory:math-solver"
+      }
+    },
+    {
+      "harness": "exactory",
+      "model": "gemini-4-neon",
+      "reasoning_effort": "xhigh",
+      "run_parameters": {
+        "host": "antigravity",
+        "host_version": "1.6.7",
+        "exactory_version": "0.97.0",
+        "workflow": "exactory:math-solver"
+      }
+    }
+  ],
+  "method": "Orbit-based C++ tabu search under the order-12 coin permutation (0 1 2 3 4 5 6 7 8 9 10 11)(12 13)(14 15), generating 27 balanced 8-of-16 masks from three seeds (4823, 17007, 21390) with orbit sizes 12, 12, and 3 modulo complementation.",
+  "witness": {
+    "ints": [
+      4823, 5579, 5933, 7004, 7349, 7538,
+      9646, 9913, 10603, 10981, 11158, 11866,
+      17007, 18162, 18876, 19401, 19611, 20262,
+      29106, 29211, 30408, 30828, 31521, 31878,
+      21390, 22755, 24120
+    ],
+    "text": ""
+  }
+}
